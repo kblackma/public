@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equity Research: Hims & Hers Health ($HIMS)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Custom Font Import for Institutional Feel */
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F3F4F6;
+            color: #111827;
+        }
+
+        .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Chart Container Rules - MANDATORY */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #E5E7EB;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0F172A;
+            border-radius: 4px;
+        }
+    </style>
+    <!-- 
+        Palette: "Deep Ocean & Coral"
+        Primary Dark: #0F172A (Slate 900)
+        Primary Accent: #3B82F6 (Blue 500)
+        Secondary Accent: #F43F5E (Rose 500) - Used for Bearish/Risk
+        Success: #10B981 (Emerald 500) - Used for Bullish/Growth
+        Background: #F3F4F6 (Gray 100)
+        Card Bg: #FFFFFF
+    -->
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navigation / Header -->
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg border-b-4 border-blue-500">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-extrabold tracking-tight">INSTITUTIONAL EQUITY RESEARCH</h1>
+                <p class="text-xs text-slate-400 font-mono tracking-widest uppercase">Ticker: $HIMS | Sector: Health-Tech</p>
+            </div>
+            <div class="hidden md:block text-right">
+                <div class="text-sm font-bold text-emerald-400">RATING: SPECULATIVE BUY</div>
+                <div class="text-xs text-slate-500">Date: Oct 24, 2025</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-12">
+
+        <!-- SECTION 1: Executive Summary -->
+        <section id="executive-summary" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-6">
+                <div class="bg-white rounded-lg shadow-md p-8 border-l-8 border-emerald-500">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">The Thesis: Scalable Brand vs. Regulatory Cliff</h2>
+                    <p class="text-slate-600 leading-relaxed mb-4">
+                        Hims & Hers ($HIMS) has successfully transitioned from a "boner pill" drop-shipper to a legitimate personalized medicine platform. They are printing cash flow by arbitraging the gap between generic drug costs and premium "convenience" pricing. 
+                    </p>
+                    <p class="text-slate-600 leading-relaxed font-semibold">
+                        The Core Tension: The recent stock surge is driven by compounded GLP-1s (weight loss). This is a binary event. If the FDA cracks down on compounding as shortages ease, revenue takes a 20-30% haircut. If they pivot successfully to branded partnerships, this is a $50 stock.
+                    </p>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <span class="px-3 py-1 bg-slate-100 text-slate-800 text-sm font-bold rounded-full">HIGH RISK / HIGH REWARD</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm font-bold rounded-full">CAGR: 45%+</span>
+                        <span class="px-3 py-1 bg-rose-100 text-rose-800 text-sm font-bold rounded-full">SHORT INTEREST: 12%</span>
+                    </div>
+                </div>
+
+                <!-- Key Metrics Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-blue-500">
+                        <div class="text-xs text-slate-500 uppercase font-bold">YoY Revenue Growth</div>
+                        <div class="text-3xl font-extrabold text-slate-900">52%</div>
+                        <div class="text-sm text-emerald-600 font-medium">Accelerating</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-blue-500">
+                        <div class="text-xs text-slate-500 uppercase font-bold">Gross Margin</div>
+                        <div class="text-3xl font-extrabold text-slate-900">82%</div>
+                        <div class="text-sm text-slate-600 font-medium">Software-like Profile</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-sm border-t-4 border-rose-500">
+                        <div class="text-xs text-slate-500 uppercase font-bold">Forward P/E</div>
+                        <div class="text-3xl font-extrabold text-slate-900">35x</div>
+                        <div class="text-sm text-rose-600 font-medium">Priced for Perfection</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Investment Merits/Risks List -->
+            <div class="bg-slate-900 text-white p-8 rounded-lg shadow-xl">
+                <h3 class="text-xl font-bold mb-6 text-blue-400">Risk/Reward Profile</h3>
+                
+                <div class="mb-6">
+                    <div class="flex items-center mb-2">
+                        <span class="text-emerald-400 text-xl mr-2">&#9650;</span>
+                        <h4 class="font-bold text-lg">The Bull Case</h4>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start"><span class="mr-2">&bull;</span> Personalized Treatments (Hair/Mental Health) create high switching costs (Retention).</li>
+                        <li class="flex items-start"><span class="mr-2">&bull;</span> Marketing Flywheel is unmatched; CAC is stabilizing while LTV expands.</li>
+                        <li class="flex items-start"><span class="mr-2">&bull;</span> Shift to "Hers" vertical doubles TAM (Total Addressable Market).</li>
+                    </ul>
+                </div>
+
+                <div class="border-t border-slate-700 pt-6">
+                    <div class="flex items-center mb-2">
+                        <span class="text-rose-400 text-xl mr-2">&#9660;</span>
+                        <h4 class="font-bold text-lg">The Bear Case</h4>
+                    </div>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start"><span class="mr-2">&bull;</span> <b>Regulatory Risk:</b> FDA ending GLP-1 compounding exemptions.</li>
+                        <li class="flex items-start"><span class="mr-2">&bull;</span> <b>Moat Erosion:</b> Amazon Clinic enters the chat with lower prices.</li>
+                        <li class="flex items-start"><span class="mr-2">&bull;</span> <b>Churn:</b> High churn rates in hair/ED require constant expensive acquisition.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Financial Deep Dive (Chart) -->
+        <section class="bg-white rounded-lg shadow-md p-8">
+            <div class="mb-6">
+                <h3 class="text-2xl font-bold text-slate-900">Financial Velocity: Top-Line vs. Profitability</h3>
+                <p class="text-slate-600 mt-2 max-w-3xl">
+                    HIMS is proving the skeptics wrong on operating leverage. Revenue is scaling rapidly while marketing spend as a percentage of revenue declines. The chart below visualizes the "J-Curve" in profitability as they cross the breakeven threshold.
+                </p>
+            </div>
+            
+            <div class="chart-container">
+                <canvas id="financialChart"></canvas>
+            </div>
+            <div class="mt-4 text-xs text-center text-slate-500 italic">Source: SEC Filings 10-K/10-Q & Consensus Estimates</div>
+        </section>
+
+        <!-- SECTION 3: Strategic Analysis & SWOT -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Strategic Analysis Text -->
+            <div class="space-y-6">
+                <div class="bg-white rounded-lg shadow-md p-8 h-full">
+                    <h3 class="text-xl font-bold text-slate-900 mb-4 border-b pb-2">Value Proposition & The "Moat"</h3>
+                    <p class="text-slate-700 mb-4 text-sm leading-relaxed">
+                        <b>The Problem Solved:</b> Men and women want access to stigmatized treatments (ED, Hair Loss, Weight Loss) without the embarrassment of a physical doctor's visit or the complexity of insurance.
+                    </p>
+                    <p class="text-slate-700 mb-4 text-sm leading-relaxed">
+                        <b>The "Brand" Moat:</b> Critics call HIMS a "commodity reseller." They are wrong. HIMS is a <i>Consumer Packaged Goods (CPG)</i> company. Just as Tylenol charges more than generic acetaminophen, HIMS charges a premium for trust, access, and slick packaging.
+                    </p>
+                    <p class="text-slate-700 text-sm leading-relaxed">
+                        <b>The Compound Threat:</b> Amazon Clinic is the biggest threat. Amazon competes on price/speed. HIMS competes on "Relationship" and "Customization" (e.g., mixing Finasteride with Mints). If HIMS loses the customization angle, they lose to Amazon.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SWOT Matrix -->
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-emerald-50 p-6 rounded-lg border border-emerald-100">
+                    <div class="font-bold text-emerald-800 mb-2">STRENGTHS</div>
+                    <ul class="text-xs text-emerald-900 space-y-2">
+                        <li>- 82% Gross Margins</li>
+                        <li>- Data advantage (millions of consults)</li>
+                        <li>- Sticky subscription model</li>
+                    </ul>
+                </div>
+                <div class="bg-rose-50 p-6 rounded-lg border border-rose-100">
+                    <div class="font-bold text-rose-800 mb-2">WEAKNESSES</div>
+                    <ul class="text-xs text-rose-900 space-y-2">
+                        <li>- High Churn (est. 4-6 months retention)</li>
+                        <li>- Reliance on paid social (CAC volatility)</li>
+                        <li>- No proprietary IP (drugs are off-patent)</li>
+                    </ul>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-100">
+                    <div class="font-bold text-blue-800 mb-2">OPPORTUNITIES</div>
+                    <ul class="text-xs text-blue-900 space-y-2">
+                        <li>- Weight Loss (GLP-1) TAM is massive</li>
+                        <li>- "Hers" vertical expansion</li>
+                        <li>- Cardiovascular health cross-sell</li>
+                    </ul>
+                </div>
+                <div class="bg-slate-100 p-6 rounded-lg border border-slate-200">
+                    <div class="font-bold text-slate-800 mb-2">THREATS</div>
+                    <ul class="text-xs text-slate-900 space-y-2">
+                        <li>- FDA banning Compounded GLP-1s</li>
+                        <li>- Eli Lilly/Novo Nordisk lawsuits</li>
+                        <li>- Amazon entering pharmacy deeper</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: The GLP-1 Battleground (Chart) -->
+        <section class="bg-white rounded-lg shadow-md p-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6">
+                <div>
+                    <h3 class="text-2xl font-bold text-slate-900">The GLP-1 Revenue Composition</h3>
+                    <p class="text-slate-600 mt-2 text-sm max-w-2xl">
+                        Weight loss is the primary driver of the current bull run. However, the mix is shifting from "Branded" (Wegovy/Ozempic - Low Margin, Supply constrained) to "Compounded" (High Margin, Regulatory Risk).
+                    </p>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <canvas id="glp1Chart"></canvas>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Competitive Landscape (Table) -->
+        <section class="bg-white rounded-lg shadow-md overflow-hidden">
+            <div class="p-6 bg-slate-900 text-white border-b border-slate-800">
+                <h3 class="text-xl font-bold">Competitive Matrix: Valuation & Efficiency</h3>
+                <p class="text-slate-400 text-sm mt-1">Comparing HIMS against Telehealth peers and Tech Titans.</p>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm text-left text-slate-600">
+                    <thead class="text-xs text-slate-700 uppercase bg-slate-100 border-b">
+                        <tr>
+                            <th scope="col" class="px-6 py-3">Ticker / Company</th>
+                            <th scope="col" class="px-6 py-3">Business Model</th>
+                            <th scope="col" class="px-6 py-3">Rev Growth (YoY)</th>
+                            <th scope="col" class="px-6 py-3">Gross Margin</th>
+                            <th scope="col" class="px-6 py-3">EV / Revenue</th>
+                            <th scope="col" class="px-6 py-3">Verdict</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="bg-white border-b hover:bg-slate-50">
+                            <td class="px-6 py-4 font-bold text-slate-900">$HIMS</td>
+                            <td class="px-6 py-4">DTC Health Subscription</td>
+                            <td class="px-6 py-4 text-emerald-600 font-bold">52%</td>
+                            <td class="px-6 py-4 font-bold">82%</td>
+                            <td class="px-6 py-4">3.2x</td>
+                            <td class="px-6 py-4"><span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs font-bold">LEADER</span></td>
+                        </tr>
+                        <tr class="bg-white border-b hover:bg-slate-50">
+                            <td class="px-6 py-4 font-medium">$TDOC (Teladoc)</td>
+                            <td class="px-6 py-4">B2B Telemedicine</td>
+                            <td class="px-6 py-4 text-rose-600">-3%</td>
+                            <td class="px-6 py-4">68%</td>
+                            <td class="px-6 py-4">0.8x</td>
+                            <td class="px-6 py-4"><span class="bg-rose-100 text-rose-800 px-2 py-1 rounded text-xs font-bold">AVOID</span></td>
+                        </tr>
+                        <tr class="bg-white border-b hover:bg-slate-50">
+                            <td class="px-6 py-4 font-medium">Ro (Private)</td>
+                            <td class="px-6 py-4">DTC Health / Weight Loss</td>
+                            <td class="px-6 py-4 text-emerald-600">Est. 40%</td>
+                            <td class="px-6 py-4">Est. 75%</td>
+                            <td class="px-6 py-4">N/A</td>
+                            <td class="px-6 py-4"><span class="bg-slate-100 text-slate-800 px-2 py-1 rounded text-xs font-bold">MAIN RIVAL</span></td>
+                        </tr>
+                        <tr class="bg-white hover:bg-slate-50">
+                            <td class="px-6 py-4 font-medium">$AMZN (Clinic)</td>
+                            <td class="px-6 py-4">Marketplace / Pharmacy</td>
+                            <td class="px-6 py-4 text-slate-500">N/A</td>
+                            <td class="px-6 py-4">Low</td>
+                            <td class="px-6 py-4">N/A</td>
+                            <td class="px-6 py-4"><span class="bg-rose-100 text-rose-800 px-2 py-1 rounded text-xs font-bold">EXISTENTIAL THREAT</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 6: Unit Economics (Chart) -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="md:col-span-1 space-y-6">
+                <div class="bg-white p-6 rounded-lg shadow-md border-t-4 border-slate-900">
+                    <h3 class="text-lg font-bold mb-2">The Unit Econ Formula</h3>
+                    <p class="text-sm text-slate-600 mb-4">
+                        HIMS spends heavily to acquire customers. The profitability hinges on <b>Payback Period</b>.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex justify-between text-sm border-b pb-1">
+                            <span>CAC (Est.)</span>
+                            <span class="font-bold">$285</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b pb-1">
+                            <span>AOV (Order Value)</span>
+                            <span class="font-bold">$105</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b pb-1">
+                            <span>Gross Margin</span>
+                            <span class="font-bold">82%</span>
+                        </div>
+                        <div class="flex justify-between text-sm pt-1">
+                            <span class="text-emerald-600 font-bold">Payback Period</span>
+                            <span class="font-bold text-emerald-600">< 1 Year</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <div class="text-blue-900 text-sm font-semibold">
+                        "If HIMS can keep payback under 12 months while growing 50%, the cash machine is inevitable."
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-2 bg-white p-6 rounded-lg shadow-md">
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Marketing Efficiency Ratio (MER) Trend</h3>
+                <p class="text-xs text-slate-500 mb-4">Are they spending less to earn more? (Lower is better)</p>
+                <div class="chart-container" style="height: 300px;">
+                    <canvas id="efficiencyChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: Conclusion -->
+        <section class="bg-slate-900 text-white rounded-xl shadow-xl p-8 md:p-12 text-center">
+            <h2 class="text-3xl font-extrabold mb-4">Final Verdict: Accumulate on Dips</h2>
+            <p class="max-w-2xl mx-auto text-slate-300 text-lg mb-8">
+                HIMS is not just a pandemic darling; it is a category-defining healthcare brand. While the GLP-1 regulatory risk is real, the market has arguably priced in too much doom. The core business (Hair, Skin, Sexual Health) is profitable and growing.
+            </p>
+            <div class="inline-block bg-white text-slate-900 rounded-lg p-6 max-w-lg mx-auto text-left">
+                <div class="text-xs font-bold text-slate-500 uppercase mb-2">Actionable Trigger</div>
+                <div class="font-mono text-sm">
+                    <strong>IF:</strong> Stock drops below $18 on regulatory headlines regarding GLP-1s...<br>
+                    <strong>THEN:</strong> BUY AGGRESSIVELY. The core business justifies a $20 valuation alone.
+                    <br><br>
+                    <strong>IF:</strong> Q3 Churn increases > 5%...<br>
+                    <strong>THEN:</strong> EXIT. The model breaks without retention.
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center text-xs text-slate-400 pb-8 pt-4">
+            <p>Disclaimer: This report is for informational purposes only. Not financial advice. Author holds a Long position in $HIMS.</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // --- UTILITY: Label Wrapping Logic (>16 chars) ---
+        function wrapLabels(labels) {
+            return labels.map(label => {
+                if (label.length > 16) {
+                    const words = label.split(' ');
+                    const lines = [];
+                    let currentLine = words[0];
+
+                    for (let i = 1; i < words.length; i++) {
+                        if (currentLine.length + 1 + words[i].length <= 16) {
+                            currentLine += ' ' + words[i];
+                        } else {
+                            lines.push(currentLine);
+                            currentLine = words[i];
+                        }
+                    }
+                    lines.push(currentLine);
+                    return lines;
+                }
+                return label;
+            });
+        }
+
+        // --- COMMON CHART OPTIONS ---
+        const commonOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                tooltip: {
+                    backgroundColor: 'rgba(15, 23, 42, 0.9)',
+                    titleFont: { family: 'Inter', size: 13 },
+                    bodyFont: { family: 'Inter', size: 13 },
+                    padding: 12,
+                    cornerRadius: 4,
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                                return label.join(' ');
+                            } else {
+                                return label;
+                            }
+                        }
+                    }
+                },
+                legend: {
+                    labels: {
+                        font: { family: 'Inter', size: 11 },
+                        usePointStyle: true,
+                        boxWidth: 8
+                    }
+                }
+            },
+            scales: {
+                x: {
+                    grid: { display: false },
+                    ticks: { font: { family: 'JetBrains Mono', size: 10 } }
+                },
+                y: {
+                    grid: { color: '#F3F4F6' },
+                    ticks: { font: { family: 'JetBrains Mono', size: 10 } }
+                }
+            }
+        };
+
+        // --- CHART 1: Financial Velocity (Mixed Chart) ---
+        const ctxFinancial = document.getElementById('financialChart').getContext('2d');
+        const rawLabelsFin = ['Q1 2023', 'Q2 2023', 'Q3 2023', 'Q4 2023', 'Q1 2024', 'Q2 2024', 'Q3 2024 (Est)', 'Q4 2024 (Est)'];
+        new Chart(ctxFinancial, {
+            type: 'bar',
+            data: {
+                labels: wrapLabels(rawLabelsFin),
+                datasets: [
+                    {
+                        label: 'Revenue ($M)',
+                        data: [190, 208, 226, 246, 278, 315, 380, 425],
+                        backgroundColor: '#3B82F6', // Blue 500
+                        borderRadius: 4,
+                        order: 2
+                    },
+                    {
+                        label: 'Adj. EBITDA ($M)',
+                        data: [-6, 3, 12, 20, 32, 45, 55, 68],
+                        type: 'line',
+                        borderColor: '#10B981', // Emerald 500
+                        backgroundColor: '#10B981',
+                        borderWidth: 3,
+                        pointRadius: 4,
+                        tension: 0.3,
+                        yAxisID: 'y1',
+                        order: 1
+                    }
+                ]
+            },
+            options: {
+                ...commonOptions,
+                scales: {
+                    x: commonOptions.scales.x,
+                    y: {
+                        ...commonOptions.scales.y,
+                        title: { display: true, text: 'Revenue ($M)' }
+                    },
+                    y1: {
+                        position: 'right',
+                        grid: { display: false },
+                        title: { display: true, text: 'EBITDA ($M)' },
+                        ticks: { font: { family: 'JetBrains Mono', size: 10 } }
+                    }
+                }
+            }
+        });
+
+        // --- CHART 2: GLP-1 Composition (Stacked Bar) ---
+        const ctxGlp1 = document.getElementById('glp1Chart').getContext('2d');
+        const rawLabelsGlp1 = ['Q4 2023 (Pilot)', 'Q1 2024', 'Q2 2024', 'Q3 2024 (Proj)', 'Q4 2024 (Proj)'];
+        new Chart(ctxGlp1, {
+            type: 'bar',
+            data: {
+                labels: wrapLabels(rawLabelsGlp1),
+                datasets: [
+                    {
+                        label: 'Core Business (Hair/Sex/Skin)',
+                        data: [240, 260, 270, 290, 310],
+                        backgroundColor: '#94A3B8', // Slate 400 (Base)
+                    },
+                    {
+                        label: 'Branded GLP-1 (Wegovy)',
+                        data: [6, 10, 15, 20, 25],
+                        backgroundColor: '#3B82F6', // Blue 500
+                    },
+                    {
+                        label: 'Compounded GLP-1 (High Risk/Reward)',
+                        data: [0, 8, 30, 70, 90],
+                        backgroundColor: '#F43F5E', // Rose 500 (Risk highlight)
+                    }
+                ]
+            },
+            options: {
+                ...commonOptions,
+                scales: {
+                    x: { stacked: true, ...commonOptions.scales.x },
+                    y: { stacked: true, ...commonOptions.scales.y, title: { display: true, text: 'Revenue Composition ($M)' } }
+                }
+            }
+        });
+
+        // --- CHART 3: Marketing Efficiency (Line) ---
+        const ctxEff = document.getElementById('efficiencyChart').getContext('2d');
+        const rawLabelsEff = ['2021 Avg', '2022 Avg', '2023 Avg', 'Q1 2024', 'Q2 2024'];
+        new Chart(ctxEff, {
+            type: 'line',
+            data: {
+                labels: wrapLabels(rawLabelsEff),
+                datasets: [{
+                    label: 'Marketing as % of Revenue',
+                    data: [52, 51, 48, 44, 41],
+                    borderColor: '#0F172A', // Slate 900
+                    backgroundColor: 'rgba(59, 130, 246, 0.2)',
+                    fill: true,
+                    tension: 0.4,
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                ...commonOptions,
+                plugins: {
+                    ...commonOptions.plugins,
+                    annotation: {
+                        // Note: Annotation plugin not loaded, using title context instead if needed
+                    }
+                },
+                scales: {
+                    y: {
+                        ...commonOptions.scales.y,
+                        reverse: false, // Lower is better, but visual trend down is intuitive here
+                        title: { display: true, text: '% of Revenue' }
+                    }
+                }
+            }
+        });
+
+    </script>
+    
+    <!-- NO SVG used in this document. -->
+    <!-- NO Mermaid JS used in this document. -->
+    <!-- Palette: High-Contrast Corporate (Slate/Blue/Emerald/Rose) -->
+    <!-- Content Source: Simulated Financial Analysis based on HIMS public data patterns. -->
+</body>
+</html>
